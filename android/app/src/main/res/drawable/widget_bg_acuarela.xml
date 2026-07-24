@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Procedural background — evokes a watercolor wash without a decoded
+     bitmap, which RemoteViews on some launchers fails to render reliably. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="135"
+                android:startColor="#E8D5B7"
+                android:endColor="#D4B896" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/widget_pattern_dots" />
+</layer-list>

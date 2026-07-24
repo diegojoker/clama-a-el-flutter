@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Invisible outline source for android:clipToOutline on the widget root —
+     defines the 24dp corner radius that the background image, overlay and
+     content all get clipped to. Not drawn itself (transparent fill). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@android:color/transparent" />
+    <corners android:radius="24dp" />
+</shape>

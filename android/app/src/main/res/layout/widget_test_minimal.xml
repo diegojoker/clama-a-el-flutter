@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ultra-minimal diagnostic widget — see ClamaWidgetTestProvider. Only
+     RemoteViews-whitelisted elements (LinearLayout, TextView), hardcoded
+     text, no data reads. If this still shows "Can't load widget", the
+     problem isn't in the app's regular widget layouts. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#1A3A5C">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Clama a Él"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+</LinearLayout>

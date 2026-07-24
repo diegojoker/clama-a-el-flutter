@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Subtle 5x5 dot grid overlaid on the gradient backgrounds (Jardín,
+     Amanecer Dorado, Mar en Calma, Acuarela) for visual texture — pure
+     vector, so it's a lightweight resource reference for RemoteViews
+     instead of a decoded bitmap. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="400dp"
+    android:viewportWidth="400"
+    android:viewportHeight="400">
+    <path
+        android:fillColor="#26FFFFFF"
+        android:pathData="M35,40 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M115,40 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M195,40 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M275,40 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M355,40 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M35,120 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M115,120 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M195,120 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M275,120 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M355,120 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M35,200 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M115,200 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M195,200 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M275,200 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M355,200 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M35,280 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M115,280 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M195,280 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M275,280 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M355,280 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M35,360 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M115,360 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M195,360 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M275,360 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M355,360 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>

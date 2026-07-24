@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_small_description">Clama a Él — Versículo (pequeño)</string>
+    <string name="widget_medium_description">Clama a Él — Versículo (mediano)</string>
+    <string name="widget_large_description">Clama a Él — Versículo (grande)</string>
+    <string name="widget_test_description">Clama a Él — Prueba mínima (diagnóstico)</string>
+</resources>
